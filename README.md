@@ -41,3 +41,7 @@ Testes: `.venv/bin/python -m pytest -q`
 `git`, `python3` (3.10+), `node` (20+), [`uv`](https://docs.astral.sh/uv/), e um agente de código: **Claude Code** ou **OpenCode**.
 
 > O objetivo é aprenderes o fluxo: *Explorar → Planear → Implementar → Verificar → Commit*.
+
+---
+
+Last edited at 01/12/26 11.45 GMT+00
